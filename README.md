@@ -6,9 +6,20 @@ I’m a sophomore at Stony Brook University pursuing a B.S. degree in Computer S
 
 ### 🛠️ What I'm working with
 
-- **Languages:** Java, Python, JavaScript, HTML, CSS, OCaml
-- **Tools & Frameworks:** React, Node.js, Pandas
-- **Interests:** Web Development, Data Science, AI/ML
+<p>
+  <b>Languages:</b><br>
+  <img src="https://skillicons.dev/icons?i=java,python,typescript,js,html,css,ocaml" alt="Languages" />
+</p>
+
+<p>
+  <b>Tools & Frameworks:</b><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,angular,pytorch,sklearn" alt="Frameworks and Tools" />
+</p>
+
+<p>
+  <b>Interests:</b><br>
+  🌐 Web Development &nbsp;&nbsp;📊 Data Science &nbsp;&nbsp;🤖 AI / ML
+</p>
 
 ---
 
@@ -18,8 +29,16 @@ I'm always looking for opportunities to learn and collaborate on new projects. M
 
 ---
 
-### 📬 Let's connect!
+### 📫 Let's connect!
 
-- [LinkedIn](https://www.linkedin.com/in/zurabi-kochiashvili/)
+<div>
+  <a href="https://www.linkedin.com/in/zurabi-kochiashvili">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  
+  <a href="mailto:zurabi.kochiashvili1@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-7F7F7F?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+</div>
 
 
