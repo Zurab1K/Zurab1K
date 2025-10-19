@@ -31,14 +31,7 @@ I'm always looking for opportunities to learn and collaborate on new projects. M
 
 ### 📫 Let's connect!
 
-<div>
-  <a href="https://www.linkedin.com/in/zurabi-kochiashvili">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  
-  <a href="mailto:zurabi.kochiashvili1@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-7F7F7F?style=for-the-badge&logo=gmail" alt="Email">
-  </a>
-</div>
+  <a href="https://www.linkedin.com/in/zurabi-kochiashvili"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:zurabi.kochiashvili1@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7F7F7F?style=for-the-badge&logo=gmail" alt="Email"></a>
 
 
