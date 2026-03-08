@@ -4,9 +4,9 @@ I’m a sophomore at Stony Brook University pursuing a B.S. degree in Computer S
 
 ---
 
-### 🏆 Highlights
+### ⭐ Highlights
 
-• 🥇 **Best Creativity Hack — HopperHacks 2026**  
+• 🏆 **Best Creativity Hack — HopperHacks 2026 (Stony Brook University)**  
 Hackwarts Duelist: a computer-vision wizard dueling game using real-time gesture tracking
 
 • 🏆 **Best Use of Flowglad — DevFest 2026 (Columbia University)**  
