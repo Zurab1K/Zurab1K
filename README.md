@@ -4,6 +4,16 @@ I’m a sophomore at Stony Brook University pursuing a B.S. degree in Computer S
 
 ---
 
+### 🏆 Highlights
+
+• 🥇 **Best Creativity Hack — HopperHacks 2026**  
+Hackwarts Duelist: a computer-vision wizard dueling game using real-time gesture tracking
+
+• 🏆 **Best Use of Flowglad — DevFest 2026 (Columbia University)**  
+CareNet: an AI-powered support platform designed to help caregivers manage care coordination
+
+---
+
 ### 🛠️ What I'm working with
 
 <p>
